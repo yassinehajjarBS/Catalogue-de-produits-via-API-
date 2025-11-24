@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Chaise", "category": "Mobilier", "price": 45 },
+  { "id": 2, "name": "Table", "category": "Mobilier", "price": 120 },
+  { "id": 3, "name": "Lampe", "category": "Éclairage", "price": 30 },
+  { "id": 4, "name": "Canapé", "category": "Mobilier", "price": 300 },
+  { "id": 5, "name": "Plafonnier", "category": "Éclairage", "price": 75 }
+]

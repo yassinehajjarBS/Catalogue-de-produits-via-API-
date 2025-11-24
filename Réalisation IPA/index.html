@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liste de produits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Liste de produits</h1>
+
+    <div class="filters">
+      <!-- Recherche -->
+      <input type="text" id="search" placeholder="Rechercher un produit...">
+
+      <!-- Filtrage par catégorie -->
+      <select id="categoryFilter">
+        <option value="">Toutes les catégories</option>
+      </select>
+
+      <!-- Filtrage par prix -->
+      <input type="number" id="minPrice" placeholder="Prix min">
+      <input type="number" id="maxPrice" placeholder="Prix max">
+
+      <!-- Tri -->
+      <select id="sort">
+        <option value="">Trier par</option>
+        <option value="name-asc">Nom A→Z</option>
+        <option value="name-desc">Nom Z→A</option>
+        <option value="price-asc">Prix croissant</option>
+        <option value="price-desc">Prix décroissant</option>
+      </select>
+    </div>
+
+    <div id="productList" class="products"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
